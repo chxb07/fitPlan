@@ -2646,7 +2646,7 @@ html[lang="ar"] body {
       color-mix(in oklch, var(--foreground) 18%, transparent) 40%,
       color-mix(in oklch, var(--foreground) 6%, transparent) 70%,
       transparent 100%);
-  backdrop-filter: blur(10px);
+  backdrop-filter: blur(2px);
 }
 
 .landing-eyebrow {
@@ -2687,7 +2687,7 @@ html[lang="ar"] .landing-copy h1 {
 }
 
 .landing-copy h1 em {
-  color: var(--electric-blue);
+  color: var(--color-sky-400);
   font-style: normal;
   text-shadow: 0 2px 8px color-mix(in oklch, var(--foreground) 60%, transparent);
 }
