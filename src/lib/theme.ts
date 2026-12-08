@@ -31,8 +31,7 @@ export function applyTheme(theme: Theme): void {
 
 export function initTheme(): Theme {
   const saved = getSavedTheme();
-  const prefersDark = typeof window !== 'undefined' && window.matchMedia('(prefers-color-scheme: dark)').matches;
-  const theme = saved ?? (prefersDark ? 'dark' : 'light');
+  const theme = saved ?? 'light';
   applyTheme(theme);
   return theme;
 }
